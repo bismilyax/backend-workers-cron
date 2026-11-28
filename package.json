@@ -1,0 +1,12 @@
+{
+  "name": "backend-workers-cron",
+  "version": "1.0.0",
+  "description": "Практическая работа по бэкенду",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2", "cron": "^3.1.7"
+  }
+}
